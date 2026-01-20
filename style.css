@@ -1,0 +1,180 @@
+body {
+	width: 1000px;
+	align-content: center;
+	margin: 0 auto; 
+}
+#topbar {
+	display: flex;
+	justify-content: space-between;
+	padding: 5px;
+	border-bottom: solid 3px black;
+}
+.nav {
+	display: flex;
+}
+a {
+	padding: 5px;
+	background-color: yellow;
+}
+/* unvisited link */
+a:link {
+  color: darkred;
+}
+
+/* link */
+a:visited {
+  color: darkblue;
+}
+/* mouse over link */
+a:hover {
+  background-color: #FF00FF;
+}
+
+#uwu {
+	text-align: justify;
+}
+
+h1 {
+	color: white;
+	background-color: red;
+	text-align: center;
+	margin-bottom: 10px;
+	margin-top: 10px;
+	font-size: 100pt;
+}
+#heading {
+	border-bottom: solid 5px yellow;
+}
+.one {
+	width: 500px;
+	padding: 5px;
+	float: left;
+
+}
+.par {
+	width:235px;
+	float: left;
+	padding: 6px;
+	text-align: justify;
+}
+img {
+	width: 480px;
+	height: 450px;
+}
+
+.rcolumn {
+	width: 485px;
+	float: left;
+}
+h6 {
+font-size: 80pt;
+margin-top: 10px;
+margin-bottom: 10px;
+text-align: center;
+}
+#fly {
+	float: left;
+	width: 120px;
+}
+.idek {
+	width: 400px;
+	float: left;
+	padding: 8px;
+}
+#image1 {
+	width: 350px;
+	height: 400px;
+	background-color: lightgray;
+	float: left; 
+	margin-right: 15px;
+}
+#redparaf {
+	color: red; 
+	font-style: oblique; 
+	font-size: 25px; 
+	margin: 1px; 
+	padding-left: 5px;
+}
+#grayparaf {
+	color: dimgrey; 
+	font-style: oblique; 
+	font-size: 25px; 
+	margin: 1px; 
+	padding: 8px;
+	margin-left: 5px;
+}
+.quote {
+	font-size: 30pt
+}
+.paraf {
+	float: left;
+	width: 300px;
+	padding: 5px;
+	text-align: justify;
+}
+#qt {
+	clear: both; 
+}
+#item {
+	float: left;
+	margin-right: 8px;
+}
+#yoho {
+	clear: left;
+	float: left;
+	margin-right: 5px;
+	margin-top: 0px;
+}
+#drums {
+	float: left;
+	width: 350px;
+	text-align: justify;
+	padding: 8px;
+	padding-top: 0px;
+}
+#drumss {
+	float: left;
+	width: 300px;
+	text-align: justify;
+	padding: 8px;
+	padding-top: 0px;
+}
+#hey {
+	clear: both; 
+	float: left; 
+	margin-right: 10px;
+}
+#image2 {
+	width: 200px; 
+	height: 200px; 
+	background-color: lightgray;
+}
+#ldiv {
+	float: left;
+	border-left: solid 3px gray;
+	width: 296px;
+	padding: 6px;
+}
+#who {
+	text-align: justify;
+}
+#omo {
+	background-color: gray; 
+	width: 296px; 
+	height:200px;
+}
+#owo {
+	float: left; 
+	width: 438px; 
+	height: 180px; 
+	margin-left: 10px; 
+	background-color: lightgray; 
+	padding: 10px;
+}
+#n2 {
+	padding-left: 15px; 
+	margin-top: 10px;
+}
+#dope {
+	text-align: center;
+}
